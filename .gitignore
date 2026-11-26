@@ -1,0 +1,23 @@
+# Build outputs & packaged jpackage runtime
+build/
+dist/
+out/
+target/
+
+# Java artifacts
+*.class
+*.jar
+*.war
+*.ear
+hs_err_pid*
+
+# IDE / OS metadata
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+.DS_Store
+Thumbs.db
+*.log
